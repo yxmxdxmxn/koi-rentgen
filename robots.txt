@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yxmxdxmxn.github.io/koi-rentgen/sitemap.xml
